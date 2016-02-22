@@ -1,0 +1,1 @@
+Follow these instructions: http://ftcforum.usfirst.org/showthread.php?1029-Tutorial-on-using-Git-with-RobotC-in-FTC
